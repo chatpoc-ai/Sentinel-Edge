@@ -1,0 +1,8 @@
+{
+  "name": "Sentinel Edge",
+  "description": "Offline-first intelligent video monitoring system using Edge AI simulation for real-time threat detection and analytics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
